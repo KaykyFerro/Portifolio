@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Kayky Vinícius Rodrigues Ferro — Portfolio</title>
+  <desc id="desc">Banner escuro com gradientes roxo e azul, identidade visual tecnológica e apresentação do portfólio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b16"/><stop offset=".55" stop-color="#11152a"/><stop offset="1" stop-color="#090e1d"/></linearGradient>
+    <radialGradient id="glow1"><stop stop-color="#7958ff" stop-opacity=".5"/><stop offset="1" stop-color="#7958ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2"><stop stop-color="#3489ff" stop-opacity=".34"/><stop offset="1" stop-color="#3489ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9b82ff"/><stop offset="1" stop-color="#55a3ff"/></linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#aeb8e8" stroke-opacity=".08"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1600" height="520" rx="30" fill="url(#bg)"/>
+  <rect width="1600" height="520" rx="30" fill="url(#grid)"/>
+  <ellipse cx="1280" cy="90" rx="440" ry="300" fill="url(#glow1)" filter="url(#blur)"/>
+  <ellipse cx="900" cy="490" rx="520" ry="250" fill="url(#glow2)" filter="url(#blur)"/>
+  <g opacity=".8" fill="none" stroke="url(#accent)">
+    <path d="M980 84h340l70 70v200l-70 70H980" stroke-opacity=".42" stroke-width="2"/>
+    <path d="M1040 126h250l58 58v140l-58 58h-250" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M1120 170h150l38 38v64l-38 38h-150" stroke-opacity=".24" stroke-width="2"/>
+    <circle cx="1334" cy="84" r="8" fill="#9b82ff" stroke="none"/>
+    <circle cx="980" cy="424" r="6" fill="#55a3ff" stroke="none"/>
+  </g>
+  <g transform="translate(130 122)">
+    <rect width="76" height="76" rx="20" fill="#121a31" stroke="#8c76ff" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M24 51V25h8l12 17 12-17h8v26h-8V37L44 53 32 37v14z" fill="url(#accent)"/>
+  </g>
+  <text x="130" y="264" fill="#f5f6ff" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2">KAYKY VINÍCIUS</text>
+  <text x="130" y="333" fill="#f5f6ff" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-2">RODRIGUES FERRO</text>
+  <rect x="132" y="374" width="86" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="238" y="384" fill="#b8bfd8" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="4">SOFTWARE · TECNOLOGIA · PRODUTO</text>
+  <text x="1340" y="452" fill="#8992b5" font-family="monospace" font-size="13" letter-spacing="2" text-anchor="end">PORTFOLIO / 2026</text>
+</svg>
